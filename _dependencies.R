@@ -6,4 +6,5 @@ library(sf)
 library(dbplyr)
 library(shiny.telemetry)
 library(ggtext)
+library(rdshinyappar)   # lagg_till_bakgrundskarta() i kartan (flik Geografi)
 # ... lägg till fler paket vid behov

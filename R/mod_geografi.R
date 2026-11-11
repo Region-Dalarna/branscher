@@ -137,8 +137,7 @@ mod_geografi_server <- function(id, aktiv = shiny::reactive(TRUE)) {
 
     output$karta <- leaflet::renderLeaflet({
       leaflet::leaflet(options = leaflet::leafletOptions(preferCanvas = TRUE, zoomSnap = 0.25)) |>
-        leaflet::addProviderTiles('OpenStreetMap.Mapnik',
-                                  options = leaflet::providerTileOptions(opacity = 0.45)) |>
+        rdshinyappar::lagg_till_bakgrundskarta() |>
         leaflet::fitBounds(12.1, 59.8, 16.8, 62.3)
     })
 
