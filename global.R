@@ -14,11 +14,11 @@ library(purrr)
 library(readr)
 library(ggplot2)
 library(ggiraph)
+library(DBI)
+library(RPostgres)
+library(rdshinyappar)
 
 # ---- Delade hjälpfunktioner för Samhällsanalys Shiny-appar -----------------
-# Standardrad för Region Dalarnas Shiny-appar (direkt under library()).
-source("https://raw.githubusercontent.com/Region-Dalarna/funktioner/main/func_shinyappar.R",
-       encoding = "utf-8", echo = FALSE)
 
 # ---- Telemetri (användningsstatistik, se Adminportalen) --------------------
 telemetry <- skapa_telemetry("branscher")
