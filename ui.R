@@ -121,6 +121,7 @@ shinyUI(
         href = 'mailto:samhallsanalys@regiondalarna.se',
         'samhallsanalys@regiondalarna.se'
       )
-    )
+    ),
+    julspecial(figur = 'gang_portfolj')
   )
 )
