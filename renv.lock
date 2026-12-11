@@ -3211,7 +3211,7 @@
       "Source": "GitHub",
       "Title": "Runtime-hjälpare för Region Dalarnas Shiny-appar",
       "Authors@R": "c( person(\"Peter\", \"Möller\", , \"larspetermoller@gmail.com\", role = c(\"aut\", \"cre\")), person(\"Region Dalarna\", role = \"cph\") )",
-      "Description": "Hjälpfunktioner som Region Dalarnas Shiny-appar använder i drift: databasuppkopplingar (läs/skriv), lösenordshantering via .Renviron, tabellistning i PostGIS, EWKB-till-sf-konvertering, gemensam shiny.telemetry-loggning och en gratis bakgrundskarta för leaflet-kartor. Utbrutet ur func_shinyappar.R i Region-Dalarna/funktioner.",
+      "Description": "Hjälpfunktioner som Region Dalarnas Shiny-appar använder i drift: databasuppkopplingar (läs/skriv), lösenordshantering via .Renviron, tabellistning i PostGIS, EWKB-till-sf-konvertering, gemensam shiny.telemetry-loggning, en gratis bakgrundskarta för leaflet-kartor och ett delat julpynt (julspecial()). Utbrutet ur func_shinyappar.R i Region-Dalarna/funktioner.",
       "License": "MIT + file LICENSE",
       "Encoding": "UTF-8",
       "Roxygen": "list(markdown = TRUE)",
@@ -3240,12 +3240,12 @@
       "Author": "Peter Möller [aut, cre], Region Dalarna [cph]",
       "Maintainer": "Peter Möller <larspetermoller@gmail.com>",
       "RemoteType": "github",
+      "RemoteHost": "api.github.com",
       "RemoteUsername": "Region-Dalarna",
       "RemoteRepo": "rdpaket",
       "RemoteSubdir": "packages/rdshinyappar",
       "RemoteRef": "main",
-      "RemoteSha": "970347f38c1a2758a8c1d73f580c78bcb10d281e",
-      "RemoteHost": "api.github.com"
+      "RemoteSha": "970347f38c1a2758a8c1d73f580c78bcb10d281e"
     },
     "readr": {
       "Package": "readr",
